@@ -1,280 +1,5 @@
 [
   {
-    "id": 18524096,
-    "company_display": "ByteDance",
-    "title": "Site Reliability Engineer\" - Graduate (CIS) - 2027 Start",
-    "location": "Singapore",
-    "url": "https://joinbytedance.com/search/7702367768612587829",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-10-30T09:07:39.575340+00:00"
-  },
-  {
-    "id": 18524194,
-    "company_display": "Amazon",
-    "title": "Business Developer Intern, Early Careers 2027",
-    "location": "Munich, Bavaria, DEU",
-    "url": "https://www.amazon.jobs/en/jobs/10593299/business-developer-intern-early-careers-2027",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-10-30T09:14:13.882398+00:00"
-  },
-  {
-    "id": 18524353,
-    "company_display": "Autodesk",
-    "title": "Intern, QA Engineer (Javascript) - 12 months",
-    "location": "Sheffield, GBP",
-    "url": "https://autodesk.wd1.myworkdayjobs.com/en-US/uni/job/Sheffield-GBP/Intern--QA-Engineer--Javascript----12-months_26WD101692-2",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-30T10:14:04.297323+00:00",
-    "date_discovered": "2026-10-30T10:14:05.089574+00:00"
-  },
-  {
-    "id": 18524364,
-    "company_display": "Amazon",
-    "title": "Business Developer Intern, Early Careers 2027",
-    "location": "London, England, GBR",
-    "url": "https://www.amazon.jobs/en/jobs/10593322/business-developer-intern-early-careers-2027",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-10-30T10:14:39.307190+00:00"
-  },
-  {
-    "id": 18524400,
-    "company_display": "GE Vernova",
-    "title": "Software Engineering Intern",
-    "location": "Cambridge, UK",
-    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Software-Engineering-Intern_R5057006-2",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-30T11:01:48.080973+00:00",
-    "date_discovered": "2026-10-30T11:05:33.984499+00:00"
-  },
-  {
-    "id": 18524548,
-    "company_display": "IBM",
-    "title": "Internship: AI Enablement for Embedded Firmware Development (f/m/x)",
-    "location": "Ehningen, DE",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=139192",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-10-30T11:40:23.842882+00:00"
-  },
-  {
-    "id": 18524644,
-    "company_display": "Amazon",
-    "title": "Graduate System Engineer, ESC Managed Operations",
-    "location": "Madrid, Community of Madrid, ESP",
-    "url": "https://www.amazon.jobs/en/jobs/10571654/graduate-system-engineer-esc-managed-operations",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-10-30T11:49:27.519194+00:00"
-  },
-  {
-    "id": 18524687,
-    "company_display": "Apple",
-    "title": "Intern, Site Reliability Engineer, iCloud",
-    "location": "United Kingdom",
-    "url": "https://jobs.apple.com/en-us/details/200691892/intern-site-reliability-engineer-icloud?team=SFTWR",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-30T11:27:45.084000+00:00",
-    "date_discovered": "2026-10-30T12:07:08.495722+00:00"
-  },
-  {
-    "id": 18524836,
-    "company_display": "Lila Sciences",
-    "title": "Co-Op, SCADA Engineer",
-    "location": "Cambridge, MA USA",
-    "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4467407009",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-30T12:35:36+00:00",
-    "date_discovered": "2026-10-30T12:36:31.818316+00:00"
-  },
-  {
-    "id": 18524890,
-    "company_display": "Microsoft",
-    "title": "Cambridge Internship Program Azure Research, Security and Privacy",
-    "location": "United Kingdom, Cambridgeshire, Cambridge",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557050102",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-10-30T12:45:44.167810+00:00"
-  },
-  {
-    "id": 18525088,
-    "company_display": "Amazon",
-    "title": "Critical Project Engineer Intern",
-    "location": "SGP",
-    "url": "https://www.amazon.jobs/en/jobs/10563242/critical-project-engineer-intern",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-10-30T13:19:02.647812+00:00"
-  },
-  {
-    "id": 18525436,
-    "company_display": "GCM Grosvenor",
-    "title": "2027 Cybersecurity Summer Intern",
-    "location": "Chicago, Illinois, USA",
-    "url": "https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8035929003",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-30T14:12:51+00:00",
-    "date_discovered": "2026-10-30T14:37:22.328289+00:00"
-  },
-  {
-    "id": 18525789,
-    "company_display": "Netapp",
-    "title": "Solutions Engineering Intern - Iberia",
-    "location": "Madrid, Spain Office (MADRID)",
-    "url": "https://netapp.eightfold.ai/careers/job/45273350",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-10-30T15:42:09.286458+00:00"
-  },
-  {
-    "id": 18526151,
-    "company_display": "Apple",
-    "title": "Technical Internship - Apple Wallet, Payments & Commerce",
-    "location": "United Kingdom",
-    "url": "https://jobs.apple.com/en-us/details/200692619/technical-internship-apple-wallet-payments-commerce?team=SFTWR",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-30T16:12:26.700000+00:00",
-    "date_discovered": "2026-10-30T16:38:15.106469+00:00"
-  },
-  {
-    "id": 18526464,
-    "company_display": "Commonwealth Fusion Systems",
-    "title": "Intern - Fusion Fuel Systems - Spring or Summer 2027",
-    "location": "Devens, MA",
-    "url": "https://jobs.lever.co/cfsenergy/b464985c-bfc2-4efb-91db-7dd1a92f8f4b",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-10-30T17:35:25.009497+00:00"
-  },
-  {
-    "id": 18526623,
-    "company_display": "Keysight",
-    "title": "Solutions Engineering, Intern",
-    "location": "Santa Clara, California",
-    "url": "https://careers-keysight.icims.com/jobs/55091/login",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-30T17:45:00+00:00",
-    "date_discovered": "2026-10-30T17:47:04.304721+00:00"
-  },
-  {
-    "id": 18526758,
-    "company_display": "Mit-Lincoln-Laboratory",
-    "title": "Summer Research Program Graduate Intern 2027, Tactical Defense Systems (Group 10-08)",
-    "location": "Lexington, MA",
-    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027%2C-Tactical-Defense-Systems-%28Group-10-08%29-MA-02420/1446454700/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-10-30T18:13:38.915117+00:00"
-  },
-  {
-    "id": 18526918,
-    "company_display": "Raytheon",
-    "title": "Systems Engineer Intern (Summer 2027) - Tac Comm - Onsite",
-    "location": "US-IA-CEDAR RAPIDS-137 ~ 855 35Th St NE ~ BLDG 137",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Systems-Engineer-Intern--Summer-2027-----Tac-Comm---Onsite_01886283",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-30T18:39:21.870159+00:00",
-    "date_discovered": "2026-10-30T18:43:38.579218+00:00"
-  },
-  {
-    "id": 18527223,
-    "company_display": "News Corp",
-    "title": "Summer 2027 Internship Program \u2013 Software Engineering Intern",
-    "location": "NYC - 1211 Ave of the Americas",
-    "url": "https://dowjones.wd1.myworkdayjobs.com/en-US/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Summer-2027-Internship-Program---Software-Engineering-Intern_Job_Req_55892",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-30T19:19:44.638970+00:00",
-    "date_discovered": "2026-10-30T19:19:48.011490+00:00"
-  },
-  {
-    "id": 18527259,
-    "company_display": "Nintendo",
-    "title": "Intern - Software Engineer, Graphics (NTD)",
-    "location": "Redmond, WA",
-    "url": "https://careers.nintendo.com/?gh_jid=4473550009",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-30T19:15:02+00:00",
-    "date_discovered": "2026-10-30T19:36:10.865542+00:00"
-  },
-  {
-    "id": 18527411,
-    "company_display": "Nintendo",
-    "title": "Intern - Software Engineer, Performance Tools (NTD)",
-    "location": "Redmond, WA",
-    "url": "https://careers.nintendo.com/?gh_jid=4473568009",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-30T19:44:13+00:00",
-    "date_discovered": "2026-10-30T20:05:49.177620+00:00"
-  },
-  {
-    "id": 18527810,
-    "company_display": "Analog Devices",
-    "title": "Software Engineer Intern",
-    "location": "Turkey, Istanbul, Bilisim Vadisi",
-    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Turkey-Istanbul-Bilisim-Vadisi/Software-Engineer-Intern_R267005",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-30T21:16:06.329089+00:00",
-    "date_discovered": "2026-10-30T21:16:25.466347+00:00"
-  },
-  {
-    "id": 18528318,
-    "company_display": "Amazon",
-    "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
-    "location": "Seattle, Washington, USA",
-    "url": "https://www.amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-10-30T22:49:42.510453+00:00"
-  },
-  {
-    "id": 18528665,
-    "company_display": "Aerospace-Corporation",
-    "title": "2026 Space Systems Modeling & Simulation Engineer",
-    "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2026-Space-Systems-Modeling---Simulation-Engineer_R015389",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-10-30T23:47:16.262801+00:00",
-    "date_discovered": "2026-10-30T23:47:18.883562+00:00"
-  },
-  {
-    "id": 18528728,
-    "company_display": "TikTok",
-    "title": "NA Regional & Product Policy - Project Intern (Global Monetization Product and Technology) - 2027 Start",
-    "location": "New York",
-    "url": "https://lifeattiktok.com/search/7701712657465035061",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-10-31T00:10:37.836181+00:00"
-  },
-  {
     "id": 18530546,
     "company_display": "Arm",
     "title": "Graduate Engineer \u2013 Systems Engineering",
@@ -295,17 +20,6 @@
     "country": "international",
     "updated_at": null,
     "date_discovered": "2026-10-31T12:08:34.401927+00:00"
-  },
-  {
-    "id": 18532978,
-    "company_display": "General Dynamics",
-    "title": "DevOps Engineer Intern",
-    "location": "Pittsburgh, PA, USA",
-    "url": "https://www.gd.com/careers/devops-engineer-intern-pittsburgh-pa-us-2026-75769-gdms-opportunity",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-31T00:00:00+00:00",
-    "date_discovered": "2026-11-01T13:41:16.600169+00:00"
   },
   {
     "id": 18533670,
@@ -4389,6 +4103,17 @@
     "date_discovered": "2026-11-18T00:08:48.491355+00:00"
   },
   {
+    "id": 18622157,
+    "company_display": "L3Harris",
+    "title": "Associate, Systems Engineering",
+    "location": "Colorado Springs, CO",
+    "url": "https://careers.l3harris.com/en/job/colorado-springs/associate-systems-engineering/4832/103448102608",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-11-18T02:10:44.360364+00:00"
+  },
+  {
     "id": 18622994,
     "company_display": "Airbnb",
     "title": "Software Engineering Intern (BS/MS)",
@@ -4708,17 +4433,6 @@
     "date_discovered": "2026-11-19T08:12:00.860111+00:00"
   },
   {
-    "id": 18630883,
-    "company_display": "Sezzle",
-    "title": "A.I. Engineering Intern (Remote)",
-    "location": "T\u00fcrkiye, Remote",
-    "url": "https://job-boards.greenhouse.io/sezzle/jobs/7750229003",
-    "skill_level": "intern",
-    "country": "remote",
-    "updated_at": "2026-11-19T13:06:14+00:00",
-    "date_discovered": "2026-11-19T13:06:36.208845+00:00"
-  },
-  {
     "id": 18631251,
     "company_display": "Volvo",
     "title": "Intern: Software (Summer 2027)",
@@ -4772,17 +4486,6 @@
     "country": "international",
     "updated_at": "2026-11-19T00:00:00+00:00",
     "date_discovered": "2026-11-19T15:19:27.859128+00:00"
-  },
-  {
-    "id": 18631788,
-    "company_display": "Motorola Solutions",
-    "title": "Software Development 2026 Co-Op",
-    "location": "ONT39",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/ONT39/Software-Development-2026-Co-Op_R70838",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-19T15:45:38.739711+00:00",
-    "date_discovered": "2026-11-19T15:45:58.567018+00:00"
   },
   {
     "id": 18632134,
@@ -4972,6 +4675,17 @@
     "date_discovered": "2026-11-20T07:05:53.735946+00:00"
   },
   {
+    "id": 18636707,
+    "company_display": "PwC",
+    "title": "Associate - Cloud & Digital Transformation",
+    "location": "Moka",
+    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Moka/Associate---Business-Solutions_774246WD",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-11-20T08:07:34.686251+00:00",
+    "date_discovered": "2026-11-20T08:08:32.969580+00:00"
+  },
+  {
     "id": 18636857,
     "company_display": "Asm-International",
     "title": "Engineer I, Software Engineering(\uc2e0\uc785)",
@@ -5016,28 +4730,6 @@
     "date_discovered": "2026-11-20T11:11:04.283094+00:00"
   },
   {
-    "id": 18637383,
-    "company_display": "Accenture",
-    "title": "Software Testing Internship Program (She/He/They)",
-    "location": "Lodz; Katowice",
-    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Lodz/Software-Testing-Internship-Program--She-He-They-_R00373931",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-20T12:07:05.447857+00:00",
-    "date_discovered": "2026-11-20T12:08:08.652264+00:00"
-  },
-  {
-    "id": 18638182,
-    "company_display": "Cisco",
-    "title": "Cisco Technology Experience \u2013 Internship Program for Technical High Schools",
-    "location": "Krakow, Poland",
-    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Krakow-Poland/Cisco-Technology-Experience---Internship-Program-for-Technical-High-Schools_2032636",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-20T14:44:32.737638+00:00",
-    "date_discovered": "2026-11-20T14:44:34.493067+00:00"
-  },
-  {
     "id": 18638194,
     "company_display": "GE HealthCare",
     "title": "Sourcing Analyst - Trainee Engineer",
@@ -5049,17 +4741,6 @@
     "date_discovered": "2026-11-20T14:45:36.826890+00:00"
   },
   {
-    "id": 18638285,
-    "company_display": "Symbotic",
-    "title": "Intern- Software Engineer, Front-End",
-    "location": "USA Austin, TX",
-    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-20T14:49:43.382627+00:00",
-    "date_discovered": "2026-11-20T14:49:44.673427+00:00"
-  },
-  {
     "id": 18638288,
     "company_display": "ABB",
     "title": "Digital Engineering Intern",
@@ -5069,6 +4750,17 @@
     "country": "international",
     "updated_at": "2026-11-20T00:00:00+00:00",
     "date_discovered": "2026-11-20T14:50:18.914233+00:00"
+  },
+  {
+    "id": 18638385,
+    "company_display": "Cisco",
+    "title": "Cisco Technology Experience \u2013 Internship Program for Technical High Schools",
+    "location": "Krakow, Poland",
+    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Cisco-Technology-Experience---Internship-Program-for-Technical-High-Schools_2032636/apply",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-20T00:00:00+00:00",
+    "date_discovered": "2026-11-20T15:14:00.961560+00:00"
   },
   {
     "id": 18638946,
@@ -5124,6 +4816,17 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-11-20T17:40:37.334557+00:00"
+  },
+  {
+    "id": 18639405,
+    "company_display": "IBM",
+    "title": "IBM internship Cloud Fullstack",
+    "location": "Bucharest, RO",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=145216",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-11-20T17:43:04.283746+00:00"
   },
   {
     "id": 18639556,
@@ -5302,6 +5005,17 @@
     "date_discovered": "2026-11-21T19:13:53.142860+00:00"
   },
   {
+    "id": 18644908,
+    "company_display": "Lam Research",
+    "title": "Field Service Engineer 1",
+    "location": "MY-Kulim-02 (3611)",
+    "url": "https://lamresearch.eightfold.ai/careers/job/1099556224963",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-11-21T20:43:41.714264+00:00"
+  },
+  {
     "id": 18645340,
     "company_display": "Microsoft",
     "title": "Software Engineering INTERN",
@@ -5344,17 +5058,6 @@
     "country": "international",
     "updated_at": "2026-11-22T17:16:48.069000+00:00",
     "date_discovered": "2026-11-22T17:36:27.041935+00:00"
-  },
-  {
-    "id": 18647825,
-    "company_display": "NVIDIA",
-    "title": "Software Engineering Intern",
-    "location": "Germany, Munich",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern_JR2029967",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-22T23:38:58.176719+00:00",
-    "date_discovered": "2026-11-22T23:42:23.008133+00:00"
   },
   {
     "id": 18648154,
@@ -5434,17 +5137,6 @@
     "date_discovered": "2026-11-23T04:09:45.153870+00:00"
   },
   {
-    "id": 18648507,
-    "company_display": "EA",
-    "title": "Software Engineering Dev Ops Intern",
-    "location": "Hyderabad, India \u2022 Role ID 216554 \u2022 Intern - Temporary Employee \u2022 CT - Infrastructure & Platform",
-    "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineering-Dev-Ops-Intern/216554",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-23T05:03:54.433798+00:00"
-  },
-  {
     "id": 18648665,
     "company_display": "Dell",
     "title": "Test Engineer 1",
@@ -5487,17 +5179,6 @@
     "country": "international",
     "updated_at": null,
     "date_discovered": "2026-11-23T12:04:58.615599+00:00"
-  },
-  {
-    "id": 18650247,
-    "company_display": "Dentsu",
-    "title": "Software / Salesforce Developer intern",
-    "location": "Belgrade",
-    "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/Belgrade/Software---Salesforce-Developer-intern_R1137911-1",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-23T13:15:28.264526+00:00",
-    "date_discovered": "2026-11-23T13:15:30.283152+00:00"
   },
   {
     "id": 18650435,
@@ -5676,28 +5357,6 @@
     "date_discovered": "2026-11-23T19:07:23.742448+00:00"
   },
   {
-    "id": 18652423,
-    "company_display": "T-Mobile",
-    "title": "Summer 2027 Software Engineering Intern",
-    "location": "Bellevue, Washington",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Intern_REQ380511",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-23T19:08:03.917317+00:00",
-    "date_discovered": "2026-11-23T19:10:50.071525+00:00"
-  },
-  {
-    "id": 18652424,
-    "company_display": "T-Mobile",
-    "title": "Summer 2027 Software Engineering Internship",
-    "location": "Bellevue, Washington; Overland Park, Kansas; Frisco, Texas",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380459",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-23T19:08:05.428511+00:00",
-    "date_discovered": "2026-11-23T19:10:50.130273+00:00"
-  },
-  {
     "id": 18652624,
     "company_display": "Iridium",
     "title": "Software Test Engineer I",
@@ -5709,17 +5368,6 @@
     "date_discovered": "2026-11-23T19:41:30.689471+00:00"
   },
   {
-    "id": 18652695,
-    "company_display": "Leidos",
-    "title": "Software Engineering Intern",
-    "location": "Arlington, VA",
-    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/Software-Engineering-Intern_R-00197526",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-23T19:42:31.063861+00:00",
-    "date_discovered": "2026-11-23T19:42:32.829617+00:00"
-  },
-  {
     "id": 18652756,
     "company_display": "Cadence Design Systems",
     "title": "Software Engineering Intern - Circuit Simulation",
@@ -5729,28 +5377,6 @@
     "country": "us",
     "updated_at": "2026-11-23T19:46:38.195694+00:00",
     "date_discovered": "2026-11-23T19:46:42.162838+00:00"
-  },
-  {
-    "id": 18652833,
-    "company_display": "T-Mobile",
-    "title": "Summer 2027 Database Platform Engineering Site Reliability Engineering | SRE | Internship",
-    "location": "Atlanta, Georgia",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Atlanta-Georgia/Summer-2027-Database-Platform-Engineering-Site-Reliability-Engineering---SRE---Internship_REQ380923",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-23T20:08:07.659819+00:00",
-    "date_discovered": "2026-11-23T20:10:40.413140+00:00"
-  },
-  {
-    "id": 18652834,
-    "company_display": "T-Mobile",
-    "title": "Summer 2027 Database Platform Engineering Site Reliability Engineering | SRE| Internship",
-    "location": "Atlanta, Georgia",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Atlanta-Georgia/Summer-2027-Database-Platform-Engineering-Site-Reliability-Engineering---SRE--Internship_REQ380920",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-23T20:08:08.109355+00:00",
-    "date_discovered": "2026-11-23T20:10:40.465226+00:00"
   },
   {
     "id": 18652837,
@@ -5874,6 +5500,17 @@
     "date_discovered": "2026-11-24T04:05:17.688921+00:00"
   },
   {
+    "id": 18656121,
+    "company_display": "Emerson",
+    "title": "Software Engineering Intern",
+    "location": "Shanghai, China",
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014201",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-24T00:00:00+00:00",
+    "date_discovered": "2026-11-24T06:07:10.996918+00:00"
+  },
+  {
     "id": 18656349,
     "company_display": "Jabil",
     "title": "IT Intern - Computer Science/Software",
@@ -5918,15 +5555,15 @@
     "date_discovered": "2026-11-24T11:10:45.039072+00:00"
   },
   {
-    "id": 18657226,
+    "id": 18657222,
     "company_display": "IBM",
-    "title": "Software Developer Intern 2027",
-    "location": "Krakow, PL",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=146219",
+    "title": "Internship AI Quality Software Engineer (f/m/x)",
+    "location": "Ehningen, DE",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=142013",
     "skill_level": "intern",
-    "country": "international",
+    "country": "us",
     "updated_at": null,
-    "date_discovered": "2026-11-24T12:06:40.043842+00:00"
+    "date_discovered": "2026-11-24T12:06:39.956207+00:00"
   },
   {
     "id": 18657466,
@@ -5938,17 +5575,6 @@
     "country": "us",
     "updated_at": "2026-11-24T12:46:36.736137+00:00",
     "date_discovered": "2026-11-24T12:46:37.596802+00:00"
-  },
-  {
-    "id": 18657778,
-    "company_display": "JPMorgan",
-    "title": "Software Engineer I-Java/Springboot/SQL",
-    "location": "Newark, DE, USA",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-24T00:00:00+00:00",
-    "date_discovered": "2026-11-24T13:43:26.862636+00:00"
   },
   {
     "id": 18658007,
@@ -5982,28 +5608,6 @@
     "country": "us",
     "updated_at": "2026-11-24T14:18:24.259588+00:00",
     "date_discovered": "2026-11-24T14:18:25.266167+00:00"
-  },
-  {
-    "id": 18658050,
-    "company_display": "Ciena",
-    "title": "Software Engineering - New Grad",
-    "location": "Ottawa",
-    "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Software-Engineering---New-Grad_R032171",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-24T14:19:17.130571+00:00",
-    "date_discovered": "2026-11-24T14:19:17.660141+00:00"
-  },
-  {
-    "id": 18658161,
-    "company_display": "Raytheon",
-    "title": "Software Engineering Intern (Summer 2027)",
-    "location": "US-IN-FT WAYNE-150A ~ 1010 Production Rd ~ BLDG 150A",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineering-Intern--Summer-2027-_01890983",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-24T14:39:08.607360+00:00",
-    "date_discovered": "2026-11-24T14:43:43.579579+00:00"
   },
   {
     "id": 18658732,
@@ -6105,17 +5709,6 @@
     "date_discovered": "2026-11-24T17:07:49.554828+00:00"
   },
   {
-    "id": 18659125,
-    "company_display": "Raytheon",
-    "title": "Software Engineer I (E2DNY-P1-1)",
-    "location": "US-NY-BINGHAMTON-288 ~ 31 Lewis Rd ~ LEWIS",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-NY-BINGHAMTON-288--31-Lewis-Rd--LEWIS/Software-Engineer-I--E2DNY-P1-1-_01888023",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-24T17:09:06.778765+00:00",
-    "date_discovered": "2026-11-24T17:13:23.077138+00:00"
-  },
-  {
     "id": 18659249,
     "company_display": "Ciena",
     "title": "Embedded Software Engineer - New Grad",
@@ -6149,17 +5742,6 @@
     "date_discovered": "2026-11-24T18:12:20.862336+00:00"
   },
   {
-    "id": 18659516,
-    "company_display": "Raytheon",
-    "title": "Software Engineer I (E2DVA-P1-1)",
-    "location": "US-VA-STERLING-291 ~ 22640 Davis Dr ~ DAVIS",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineer-I--E2DVA-P1-1-_01888039",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-24T18:08:38.079160+00:00",
-    "date_discovered": "2026-11-24T18:15:27.354631+00:00"
-  },
-  {
     "id": 18659695,
     "company_display": "State Street",
     "title": "Desktop Engineering Associate Intern - Full-time Internship (Jan - June 2027)",
@@ -6169,39 +5751,6 @@
     "country": "us",
     "updated_at": "2026-11-24T00:00:00+00:00",
     "date_discovered": "2026-11-24T18:44:13.523537+00:00"
-  },
-  {
-    "id": 18659798,
-    "company_display": "Deloitte",
-    "title": "Internal Services - Junior Specialist - AV Engineering - Summer/Fall 2027",
-    "location": "Multiple Locations",
-    "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Junior-Specialist-AV-Engineering-Summer-Fall-2027/376520",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-24T19:11:03.121640+00:00"
-  },
-  {
-    "id": 18659799,
-    "company_display": "Deloitte",
-    "title": "Internal Services - Associate - Software Engineering - Summer/Fall 2027",
-    "location": "Multiple Locations",
-    "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Associate-Software-Engineering-Summer-Fall-2027/376512",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-24T19:11:03.173713+00:00"
-  },
-  {
-    "id": 18659801,
-    "company_display": "Deloitte",
-    "title": "Internal Services - Associate Analyst - Cybersecurity Architecture - Summer/Fall 2027",
-    "location": "Multiple Locations",
-    "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Associate-Analyst-Cybersecurity-Architecture-Summer-Fall-2027/376510",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-24T19:11:03.206011+00:00"
   },
   {
     "id": 18659848,
@@ -6237,17 +5786,6 @@
     "date_discovered": "2026-11-24T21:07:25.242021+00:00"
   },
   {
-    "id": 18660710,
-    "company_display": "T-Mobile",
-    "title": "Summer 2027 Software Engineering Internship",
-    "location": "Bellevue, Washington",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ382100",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-24T21:37:51.027528+00:00",
-    "date_discovered": "2026-11-24T21:40:39.307292+00:00"
-  },
-  {
     "id": 18660832,
     "company_display": "Amazon",
     "title": "Front-End Engineer Internship \u2013 2027 (US)",
@@ -6279,17 +5817,6 @@
     "country": "us",
     "updated_at": "2026-11-07T00:46:10.945000+00:00",
     "date_discovered": "2026-11-24T23:07:45.508198+00:00"
-  },
-  {
-    "id": 18661269,
-    "company_display": "Northrop Grumman",
-    "title": "2027 Electronics Engineer Intern - Azusa CA",
-    "location": "United States-California-Azusa",
-    "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Azusa/XMLNAME-2027-Electronics-Engineer-Intern---Azusa-CA_R10262073-1",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-24T23:08:01.132118+00:00",
-    "date_discovered": "2026-11-24T23:12:46.719665+00:00"
   },
   {
     "id": 18661401,
@@ -6356,17 +5883,6 @@
     "country": "international",
     "updated_at": "2026-11-25T05:07:34.724000+00:00",
     "date_discovered": "2026-11-25T06:02:13.875764+00:00"
-  },
-  {
-    "id": 18663657,
-    "company_display": "L3Harris",
-    "title": "Software Engineer Intern",
-    "location": "Melbourne, FL",
-    "url": "https://careers.l3harris.com/en/job/melbourne/software-engineer-intern/4832/103762541408",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-25T08:05:30.250700+00:00"
   },
   {
     "id": 18663829,
@@ -6477,17 +5993,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-11-25T15:11:28.754338+00:00"
-  },
-  {
-    "id": 18665627,
-    "company_display": "Northrop Grumman",
-    "title": "2027 Computer Systems Intern",
-    "location": "United States-Virginia-Falls Church; United States-Illinois-Rolling Meadows; United States-Alabama-Huntsville; United States-Maryland-Linthicum; United States-California-Redondo Beach; United States-Florida-Melbourne; United States-Arizona-Chandler",
-    "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Computer-Systems-Intern_R10262127",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-25T15:38:04.307907+00:00",
-    "date_discovered": "2026-11-25T15:41:48.536581+00:00"
   },
   {
     "id": 18665652,
@@ -6886,15 +6391,15 @@
     "date_discovered": "2026-11-27T11:09:28.503863+00:00"
   },
   {
-    "id": 18678852,
-    "company_display": "Ing",
-    "title": "Intern IT Risk & Application Security Analyst",
-    "location": "Bruxelles Avenue Marnix (ING)",
-    "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Bruxelles-Avenue-Marnix-ING/Intern-IT-Risk---Application-Security-Analyst_REQ-10125288",
-    "skill_level": "intern",
+    "id": 18678649,
+    "company_display": "Cisco",
+    "title": "Graduate Site Reliability Engineer",
+    "location": "London, United Kingdom",
+    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/London-United-Kingdom/Graduate-Site-Reliability-Engineer_2033056/apply",
+    "skill_level": "entry",
     "country": "international",
-    "updated_at": "2026-11-27T13:16:29.500559+00:00",
-    "date_discovered": "2026-11-27T13:16:31.288768+00:00"
+    "updated_at": "2026-11-27T00:00:00+00:00",
+    "date_discovered": "2026-11-27T12:43:23.373726+00:00"
   },
   {
     "id": 18678911,
@@ -6941,17 +6446,6 @@
     "date_discovered": "2026-11-27T18:44:16.014282+00:00"
   },
   {
-    "id": 18681002,
-    "company_display": "Ciena",
-    "title": "Systems Integration Specialist - New Grad",
-    "location": "Ottawa",
-    "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Systems-Integration-Specialist---New-Grad_R032209",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-27T19:48:31.574238+00:00",
-    "date_discovered": "2026-11-27T19:48:32.576899+00:00"
-  },
-  {
     "id": 18681738,
     "company_display": "Schneider-Electric",
     "title": "Junior Test Engineer Intern (Apodaca, N.L.)",
@@ -6974,6 +6468,17 @@
     "date_discovered": "2026-11-28T00:12:15.075690+00:00"
   },
   {
+    "id": 18682338,
+    "company_display": "IBM",
+    "title": "IBM Internship Fullstack Javascript",
+    "location": "Bra\u0219ov / Cluj-Napoca / Timi\u0219oara / Bucharest, Romania",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=146898",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-11-28T00:12:16.294793+00:00"
+  },
+  {
     "id": 18682368,
     "company_display": "IBM",
     "title": "IBM Internship Application Developer COBOL (with French)",
@@ -6985,17 +6490,6 @@
     "date_discovered": "2026-11-28T00:12:17.208456+00:00"
   },
   {
-    "id": 18682373,
-    "company_display": "IBM",
-    "title": "IBM internship AI Enginner",
-    "location": "Brasov / Cluj-Napoca / Timisoara / Bucharest, Romania",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=146420",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-28T00:12:17.341998+00:00"
-  },
-  {
     "id": 18683945,
     "company_display": "Microsoft",
     "title": "Solution Engineering INTERN - Security",
@@ -7005,17 +6499,6 @@
     "country": "international",
     "updated_at": null,
     "date_discovered": "2026-11-28T05:46:19.317248+00:00"
-  },
-  {
-    "id": 18687952,
-    "company_display": "Honeywell",
-    "title": "Intern Bachelors Software Eng",
-    "location": "Bengaluru, Karnataka, India",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161711",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-29T00:00:00+00:00",
-    "date_discovered": "2026-11-29T17:40:24.390517+00:00"
   },
   {
     "id": 18688208,
@@ -7071,5 +6554,1248 @@
     "country": "international",
     "updated_at": null,
     "date_discovered": "2026-11-30T02:49:02.230049+00:00"
+  },
+  {
+    "id": 18689274,
+    "company_display": "Trimble",
+    "title": "Software Engineering Intern",
+    "location": "US - OR, Lake Oswego",
+    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T04:13:37.717057+00:00",
+    "date_discovered": "2026-11-30T04:13:38.137539+00:00"
+  },
+  {
+    "id": 18689403,
+    "company_display": "Nucor",
+    "title": "Software Engineer Intern",
+    "location": "Rock Hill, SC",
+    "url": "https://jobs.nucor.com/job/Rock-Hill-Software-Engineer-Intern-SC-29730/1453148000/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-11-30T05:07:56.568772+00:00"
+  },
+  {
+    "id": 18689516,
+    "company_display": "Secureframe",
+    "title": "Software Engineer, New Grad",
+    "location": "New York, NY",
+    "url": "https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-11-21T13:39:57.067000+00:00",
+    "date_discovered": "2026-11-30T06:01:51.185099+00:00"
+  },
+  {
+    "id": 18689525,
+    "company_display": "Trane-Technologies",
+    "title": "Engineering Intern",
+    "location": "Greenville, South Carolina",
+    "url": "https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Greenville-South-Carolina/Engineering-Intern_JR-18684",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-10-31T06:02:31.511140+00:00",
+    "date_discovered": "2026-11-30T06:03:38.676863+00:00"
+  },
+  {
+    "id": 18689926,
+    "company_display": "Rolls-Royce",
+    "title": "Intern- Engineering Sates & Project Management",
+    "location": "Pune",
+    "url": "https://rollsroyce.wd3.myworkdayjobs.com/en-US/Intern_Graduate/job/Pune/Intern--Engineering-Sates---Project-Management_JR6163336",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-30T07:14:33.757742+00:00",
+    "date_discovered": "2026-11-30T07:14:34.488488+00:00"
+  },
+  {
+    "id": 18689927,
+    "company_display": "Rolls-Royce",
+    "title": "Intern- Software Testing & Diagnostic- 2027",
+    "location": "Pune",
+    "url": "https://rollsroyce.wd3.myworkdayjobs.com/en-US/Intern_Graduate/job/Pune/Intern--Software-Testing---Diagnostic--2027_JR6164136-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-30T07:14:33.757999+00:00",
+    "date_discovered": "2026-11-30T07:14:34.499411+00:00"
+  },
+  {
+    "id": 18689929,
+    "company_display": "Shield AI",
+    "title": "Engineer I, Software Test and Automation - New Grad - 6218",
+    "location": "San Diego, CA, USA",
+    "url": "https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-11-04T04:39:57.299000+00:00",
+    "date_discovered": "2026-11-30T08:02:24.916241+00:00"
+  },
+  {
+    "id": 18690262,
+    "company_display": "Qube",
+    "title": "2027 \u2013 Placement Year Internship, Networks Site Reliability Engineer",
+    "location": "London",
+    "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-30T09:50:59+00:00",
+    "date_discovered": "2026-11-30T10:01:32.454065+00:00"
+  },
+  {
+    "id": 18690590,
+    "company_display": "Apple",
+    "title": "Internship - Cellular RF Transmitter Systems Engineering",
+    "location": "Germany",
+    "url": "https://jobs.apple.com/en-us/details/200697040/internship-cellular-rf-transmitter-systems-engineering?team=HRDWR",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-30T11:41:28.279000+00:00",
+    "date_discovered": "2026-11-30T12:02:23.073645+00:00"
+  },
+  {
+    "id": 18690638,
+    "company_display": "Accenture",
+    "title": "Software Engineer (C++) Internship Program (She/He/They)",
+    "location": "Warsaw; Lodz; Krakow; Wroclaw, Dominikanski Center; Katowice",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-30T12:07:48.837417+00:00",
+    "date_discovered": "2026-11-30T12:09:00.967033+00:00"
+  },
+  {
+    "id": 18690780,
+    "company_display": "IBM",
+    "title": "Software Developer Intern 2027 (12 month Placement)",
+    "location": "Hursley, GB",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=147282",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-11-30T12:41:48.559943+00:00"
+  },
+  {
+    "id": 18691125,
+    "company_display": "NVIDIA",
+    "title": "Software Engineer Intern - Test Infrastructure",
+    "location": "Germany, Wuerselen",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-30T13:39:30.449751+00:00",
+    "date_discovered": "2026-11-30T13:42:09.257871+00:00"
+  },
+  {
+    "id": 18691262,
+    "company_display": "Apple",
+    "title": "Software Engineering Intern, Creativity Apps - Copenhagen, Denmark",
+    "location": "Denmark",
+    "url": "https://jobs.apple.com/en-us/details/200695425/software-engineering-intern-creativity-apps-copenhagen-denmark?team=SFTWR",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-30T14:00:34.722000+00:00",
+    "date_discovered": "2026-11-30T14:10:42.588625+00:00"
+  },
+  {
+    "id": 18691298,
+    "company_display": "Sas-Institute",
+    "title": "Cloud Architecture Intern | CareerStart Internship Program 2027",
+    "location": "Marlow/London, UK",
+    "url": "https://global-sas.icims.com/jobs/43368/cloud-architecture-intern-%7c-careerstart-internship-program-2027/job",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-11-30T14:11:50.613518+00:00"
+  },
+  {
+    "id": 18691299,
+    "company_display": "Northrop Grumman",
+    "title": "2027 Software Engineer Dulles VA",
+    "location": "United States-Virginia-Dulles; United States-Virginia-McLean",
+    "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/XMLNAME-2027-Software-Engineer-Dulles-VA_R10256306",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-11-30T14:08:34.146029+00:00",
+    "date_discovered": "2026-11-30T14:12:41.468391+00:00"
+  },
+  {
+    "id": 18691445,
+    "company_display": "IBM",
+    "title": "IBM Internship Fullstack Quality Engineer with French",
+    "location": "Timi\u0219oara / Bucharest, Romania",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=147280",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-11-30T14:42:18.629699+00:00"
+  },
+  {
+    "id": 18691474,
+    "company_display": "IBM",
+    "title": "IBM Internship - Mobile Developer",
+    "location": "Bra\u0219ov, Cluj-Napoca, Timi\u0219oara, Bucharest, Romania",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=147273",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-11-30T14:42:19.799159+00:00"
+  },
+  {
+    "id": 18691671,
+    "company_display": "Raytheon",
+    "title": "Software Development Intern (Summer 2027)",
+    "location": "US-MA-TEWKSBURY-TB3 ~ 50 Apple Hill Dr ~ CONCORD BLDG, Tewksbury Tb3 300 Concord",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T15:09:03.787333+00:00",
+    "date_discovered": "2026-11-30T15:12:32.597316+00:00"
+  },
+  {
+    "id": 18691860,
+    "company_display": "IBM",
+    "title": "Application Developer Intern",
+    "location": "Vilnius, LT",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=146923",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-11-30T15:42:24.942118+00:00"
+  },
+  {
+    "id": 18691877,
+    "company_display": "EY",
+    "title": "Junior AWS Cloud Engineer | Cloud Migration",
+    "location": "S\u00e3o Paulo",
+    "url": "https://careers.ey.com/ey/job/S%C3%A3o-Paulo-JK-Junior-AWS-Cloud-Engineer-Cloud-Migration-SP-04543-011/1461860533/",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-11-30T15:44:30.114809+00:00"
+  },
+  {
+    "id": 18692179,
+    "company_display": "Apple",
+    "title": "iOS Software Engineering Intern, Wallet & Apple Pay - London, UK",
+    "location": "United Kingdom",
+    "url": "https://jobs.apple.com/en-us/details/200696753/ios-software-engineering-intern-wallet-apple-pay-london-uk?team=SFTWR",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-27T17:12:42.663000+00:00",
+    "date_discovered": "2026-11-30T16:37:56.271521+00:00"
+  },
+  {
+    "id": 18692245,
+    "company_display": "Northrop Grumman",
+    "title": "2027 Associate Embedded Software Engineer - Roy UT",
+    "location": "United States-Utah-Roy",
+    "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Associate-Embedded-Software-Engineer---Roy-UT_R10262293-1",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-11-30T16:39:17.236215+00:00",
+    "date_discovered": "2026-11-30T16:43:03.727066+00:00"
+  },
+  {
+    "id": 18692315,
+    "company_display": "Nightwing",
+    "title": "Cyber Engineering Internship",
+    "location": "VA543: 22270 Pacific Boulevard, Sterling, VA",
+    "url": "https://nwis.wd12.myworkdayjobs.com/en-US/NW/job/VA543-22270-Pacific-Boulevard-Sterling-VA/Cyber-Engineering-Internship_JR102294",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T16:48:31.687951+00:00",
+    "date_discovered": "2026-11-30T16:48:33.886661+00:00"
+  },
+  {
+    "id": 18692316,
+    "company_display": "Nightwing",
+    "title": "Cyber Engineering Intern",
+    "location": "SC102: 10 Patewood Drive Suite 200, Greenville, SC",
+    "url": "https://nwis.wd12.myworkdayjobs.com/en-US/NW/job/SC102-10-Patewood-Drive-Suite-200-Greenville-SC/Cyber-Engineering-Intern_JR102293",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T16:48:31.690214+00:00",
+    "date_discovered": "2026-11-30T16:48:33.908063+00:00"
+  },
+  {
+    "id": 18692481,
+    "company_display": "Kroger",
+    "title": "Spring 2027 Engineering Intern-Supply Chain",
+    "location": "Denver, CO, USA",
+    "url": "https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/251707",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T00:00:00+00:00",
+    "date_discovered": "2026-11-30T17:13:46.149336+00:00"
+  },
+  {
+    "id": 18692704,
+    "company_display": "Garmin",
+    "title": "Embedded Software Engineer Intern (Audio Products)",
+    "location": "Portland, Oregon",
+    "url": "https://careers-garmin.icims.com/jobs/19887/login",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T17:40:00+00:00",
+    "date_discovered": "2026-11-30T17:46:05.404851+00:00"
+  },
+  {
+    "id": 18692865,
+    "company_display": "Teradyne",
+    "title": "Quality Engineer, New College Graduate (Teradyne, Deer Park, IL)",
+    "location": "Deer Park",
+    "url": "https://jobs.teradyne.com/Teradyne/job/Deer-Park-Quality-Engineer%2C-New-College-Graduate-%28Teradyne%2C-Deer-Park%2C-IL%29-IL/1453536800/",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-11-30T18:13:45.341498+00:00"
+  },
+  {
+    "id": 18692894,
+    "company_display": "Bmo",
+    "title": "Global Markets Technical Summer Analyst 2028 Internship - New York",
+    "location": "New York, NY, USA",
+    "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T18:14:55.730913+00:00",
+    "date_discovered": "2026-11-30T18:14:56.819599+00:00"
+  },
+  {
+    "id": 18692956,
+    "company_display": "Trimble",
+    "title": "Software Engineering Intern",
+    "location": "US - NH, Portsmouth",
+    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---NH-Portsmouth/Software-Engineering-Intern_R57965",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T18:19:21.277392+00:00",
+    "date_discovered": "2026-11-30T18:19:21.960382+00:00"
+  },
+  {
+    "id": 18692993,
+    "company_display": "Red Hat",
+    "title": "Cloud Services Intern",
+    "location": "Brasilia - MSO",
+    "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Brasilia---MSO/Cloud-Services-Intern_R-059111",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-30T18:20:28.393908+00:00",
+    "date_discovered": "2026-11-30T18:20:28.809594+00:00"
+  },
+  {
+    "id": 18692994,
+    "company_display": "Gusto",
+    "title": "Software Engineer Internship (Summer 2027)",
+    "location": "New York, NY - Hybrid; San Francisco, CA - Hybrid",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8415853",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T18:17:11+00:00",
+    "date_discovered": "2026-11-30T18:35:24.672651+00:00"
+  },
+  {
+    "id": 18693066,
+    "company_display": "Fidelity",
+    "title": "April 2027 - Leap Software Engineer",
+    "location": "Westlake, TX; Boston, MA; Durham, NC; Merrimack, NH",
+    "url": "https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Westlake-TX/April-2027---Leap-Software-Engineer_2133870-1",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-11-30T18:45:24.982235+00:00",
+    "date_discovered": "2026-11-30T18:46:01.312773+00:00"
+  },
+  {
+    "id": 18693296,
+    "company_display": "AT&T",
+    "title": "Cybersecurity Internship",
+    "location": "Middletown, New Jersey; Dallas, Texas; Charlotte, North Carolina",
+    "url": "https://att.wd1.myworkdayjobs.com/en-US/ATTCollege/job/Middletown-New-Jersey/Cybersecurity-Internship_R-128917",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T19:16:24.781087+00:00",
+    "date_discovered": "2026-11-30T19:16:25.318343+00:00"
+  },
+  {
+    "id": 18693615,
+    "company_display": "Raytheon",
+    "title": "Software Engineering Intern (Summer 2027)",
+    "location": "US-CA-EL SEGUNDO-R01 ~ 2000 E Imperial Hwy ~ BLDG R01",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Software-Engineering-Intern--Summer-2027-_01890927",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T20:08:34.369464+00:00",
+    "date_discovered": "2026-11-30T20:13:43.948581+00:00"
+  },
+  {
+    "id": 18693700,
+    "company_display": "Thermofisher",
+    "title": "Intern \u2013 Electronics Engineering",
+    "location": "Brno, Czechia",
+    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---Electronics-Engineering_R-01374016/apply",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-26T00:00:00+00:00",
+    "date_discovered": "2026-11-30T20:19:02.541583+00:00"
+  },
+  {
+    "id": 18693741,
+    "company_display": "Booz Allen Hamilton",
+    "title": "C++ Software Engineer, Junior",
+    "location": "Beavercreek, OH",
+    "url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Beavercreek-OH/C---Software-Engineer--Junior_R0254438",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-11-30T20:40:54.478648+00:00",
+    "date_discovered": "2026-11-30T20:40:56.041435+00:00"
+  },
+  {
+    "id": 18693839,
+    "company_display": "Blizzard",
+    "title": "Blizzard 2027 Summer Internships - Site Reliability Engineering",
+    "location": "Irvine, California, USA",
+    "url": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Site-Reliability-Engineering_R028427/apply",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T00:00:00+00:00",
+    "date_discovered": "2026-11-30T20:45:11.834018+00:00"
+  },
+  {
+    "id": 18693942,
+    "company_display": "Nexteraenergy",
+    "title": "Technical Intern - Wind (2- Year Degree ONLY): Cedar Bluff - Brownell, KS",
+    "location": "Brownell, KS",
+    "url": "https://jobs.nexteraenergy.com/job/Brownell-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Cedar-Bluff-Brownell%2C-KS-KS-67521/1454537400/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-11-30T21:12:17.432230+00:00"
+  },
+  {
+    "id": 18694057,
+    "company_display": "Amazon",
+    "title": "Software Dev Engineer Intern",
+    "location": "San Jose, CRI",
+    "url": "https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-11-30T21:19:23.763655+00:00"
+  },
+  {
+    "id": 18694062,
+    "company_display": "Honeywell",
+    "title": "Intern Bachelors Software Engineer",
+    "location": "Des Moines, IA, USA",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158336",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T00:00:00+00:00",
+    "date_discovered": "2026-11-30T21:41:00.338161+00:00"
+  },
+  {
+    "id": 18694066,
+    "company_display": "Nexteraenergy",
+    "title": "Technical Intern - Wind (2- Year Degree ONLY): Peetz - Peetz, CO",
+    "location": "Peetz, CO",
+    "url": "https://jobs.nexteraenergy.com/job/Peetz-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Peetz-Peetz%2C-CO-CO-80747/1454554000/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-11-30T21:42:51.945313+00:00"
+  },
+  {
+    "id": 18694486,
+    "company_display": "Raytheon",
+    "title": "Software Engineer I (Onsite)",
+    "location": "US-IA-CEDAR RAPIDS-130 ~ 5350 C Ave NE ~ BLDG 130",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineer-I--Onsite-_01891149",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-11-30T22:38:30.062609+00:00",
+    "date_discovered": "2026-11-30T22:43:53.077707+00:00"
+  },
+  {
+    "id": 18694519,
+    "company_display": "KLA",
+    "title": "Software Quality Engineering Intern",
+    "location": "Milpitas, CA",
+    "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T22:44:20.950814+00:00",
+    "date_discovered": "2026-11-30T22:45:05.427752+00:00"
+  },
+  {
+    "id": 18694527,
+    "company_display": "Keysight",
+    "title": "Applied AI Intern \u2013 RAG & Agents",
+    "location": "Santa Rosa, California",
+    "url": "https://careers-keysight.icims.com/jobs/58554/login",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T22:31:00+00:00",
+    "date_discovered": "2026-11-30T22:46:08.982755+00:00"
+  },
+  {
+    "id": 18695245,
+    "company_display": "Thermofisher",
+    "title": "Intern - SW Engineering (Python)",
+    "location": "Brno, Czechia",
+    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---SW-Engineering--Python-_R-01374042-1/apply",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T00:00:00+00:00",
+    "date_discovered": "2026-12-01T00:48:41.406275+00:00"
+  },
+  {
+    "id": 18695277,
+    "company_display": "Uber Freight",
+    "title": "Software Engineer Intern - Summer 2027",
+    "location": "Chicago, IL, USA",
+    "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5476043008",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-01T00:54:48+00:00",
+    "date_discovered": "2026-12-01T01:05:53.775836+00:00"
+  },
+  {
+    "id": 18695881,
+    "company_display": "ByteDance",
+    "title": "Software Engineer - Intern (CIS) - 2027 Start",
+    "location": "San Jose, California",
+    "url": "https://joinbytedance.com/search/7713877957139810613",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T02:44:06.713456+00:00"
+  },
+  {
+    "id": 18696185,
+    "company_display": "PwC",
+    "title": "Risk Services - Cybersecurity Testing Internship (Jul - Dec 27)",
+    "location": "Singapore",
+    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Risk-Services---Cybersecurity-Testing-Internship--Jul---Dec-27-_777045WD",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T03:36:16.497209+00:00",
+    "date_discovered": "2026-12-01T03:44:23.225119+00:00"
+  },
+  {
+    "id": 18696470,
+    "company_display": "NVIDIA",
+    "title": "Optical Package Test Engineer - New College Grad 2027",
+    "location": "USA, CA, Santa Clara",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-12-01T05:04:33.662595+00:00",
+    "date_discovered": "2026-12-01T05:07:12.601661+00:00"
+  },
+  {
+    "id": 18696677,
+    "company_display": "Lockheed Martin",
+    "title": "System Engineering Intern",
+    "location": "Calgary, CAN",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477017501",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:48.724358+00:00"
+  },
+  {
+    "id": 18696684,
+    "company_display": "Lockheed Martin",
+    "title": "IT Project Engineer- Intern",
+    "location": "Cape Canaveral, FL",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477972606",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:48.755244+00:00"
+  },
+  {
+    "id": 18696690,
+    "company_display": "Lockheed Martin",
+    "title": "Systems Engineering- Post Grad Intern",
+    "location": "Huntsville, AL",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478014823",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:48.779627+00:00"
+  },
+  {
+    "id": 18696711,
+    "company_display": "Lockheed Martin",
+    "title": "Systems Engineer (Network & Enterprise Services) Intern",
+    "location": "Colorado Springs, CO",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477969048",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:48.859029+00:00"
+  },
+  {
+    "id": 18696714,
+    "company_display": "Lockheed Martin",
+    "title": "Systems Engineer Intern",
+    "location": "Huntsville, AL",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477478138",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:48.868825+00:00"
+  },
+  {
+    "id": 18696729,
+    "company_display": "Lockheed Martin",
+    "title": "Software Engineering Intern",
+    "location": "Marietta, GA",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477990205",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:48.921753+00:00"
+  },
+  {
+    "id": 18696730,
+    "company_display": "Lockheed Martin",
+    "title": "Software Engineering Intern - Summer 2027",
+    "location": "Highlands Ranch, CO",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477409959",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:48.925086+00:00"
+  },
+  {
+    "id": 18696731,
+    "company_display": "Lockheed Martin",
+    "title": "Software Engineering Intern (Signal Processing)",
+    "location": "Manassas, VA",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477891205",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:48.928044+00:00"
+  },
+  {
+    "id": 18696735,
+    "company_display": "Lockheed Martin",
+    "title": "Systems Engineer (Network) - Intern",
+    "location": "Mount Laurel, NJ",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478006526",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:48.940750+00:00"
+  },
+  {
+    "id": 18696740,
+    "company_display": "Lockheed Martin",
+    "title": "Systems Engineer Intern - Summer 2027",
+    "location": "King of Prussia, PA",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478146174",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:48.961051+00:00"
+  },
+  {
+    "id": 18696742,
+    "company_display": "Lockheed Martin",
+    "title": "sUAS/Drone Software Engineer - Intern",
+    "location": "San Luis Obispo, CA",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477386288",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:48.969277+00:00"
+  },
+  {
+    "id": 18696749,
+    "company_display": "Lockheed Martin",
+    "title": "Systems Engineer (Infrastructure Operating Environment) - Intern",
+    "location": "Mount Laurel, NJ; Moorestown, NJ",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477907091",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:48.997037+00:00"
+  },
+  {
+    "id": 18696750,
+    "company_display": "Lockheed Martin",
+    "title": "Software Engineer Intern",
+    "location": "Liverpool, NY",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477988823",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:49.001027+00:00"
+  },
+  {
+    "id": 18696751,
+    "company_display": "Lockheed Martin",
+    "title": "Systems Engineer - Intern",
+    "location": "Liverpool, NY",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477991471",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:49.005089+00:00"
+  },
+  {
+    "id": 18696753,
+    "company_display": "Lockheed Martin",
+    "title": "Systems Engineer - Intern",
+    "location": "Moorestown, NJ",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477952310",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:49.024136+00:00"
+  },
+  {
+    "id": 18696754,
+    "company_display": "Lockheed Martin",
+    "title": "Test Engineering - Intern",
+    "location": "Lufkin, TX",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477506388",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:49.027720+00:00"
+  },
+  {
+    "id": 18696756,
+    "company_display": "Lockheed Martin",
+    "title": "Test Engineering Summer Intern",
+    "location": "Chelmsford, MA",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478242324",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:49.034350+00:00"
+  },
+  {
+    "id": 18696758,
+    "company_display": "Lockheed Martin",
+    "title": "Software Engineer Intern",
+    "location": "Fort Worth, TX",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477854535",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:49.040034+00:00"
+  },
+  {
+    "id": 18696760,
+    "company_display": "Lockheed Martin",
+    "title": "Software Engineer - Intern",
+    "location": "Fort Worth, TX",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477460754",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:49.046258+00:00"
+  },
+  {
+    "id": 18696763,
+    "company_display": "Lockheed Martin",
+    "title": "Software Engineer - Intern",
+    "location": "Stratford, CT",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477971944",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:49.059917+00:00"
+  },
+  {
+    "id": 18696764,
+    "company_display": "Lockheed Martin",
+    "title": "Software Engineer - Intern",
+    "location": "Owego, NY",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478149210",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:49.064143+00:00"
+  },
+  {
+    "id": 18696767,
+    "company_display": "Lockheed Martin",
+    "title": "Embedded Software Engineer - Early Career",
+    "location": "Littleton, CO",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477640757",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:49.075409+00:00"
+  },
+  {
+    "id": 18696779,
+    "company_display": "Lockheed Martin",
+    "title": "Project Engineer Associate - Early Career",
+    "location": "Huntsville, AL",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477523807",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T05:16:49.119237+00:00"
+  },
+  {
+    "id": 18696878,
+    "company_display": "Micron",
+    "title": "Intern - NAND Product Engineering",
+    "location": "Penang, Malaysia - Grande",
+    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Penang-Malaysia---Grande/Intern---NAND-Product-Engineering_JR118148",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T06:02:02.121417+00:00",
+    "date_discovered": "2026-12-01T06:06:20.096079+00:00"
+  },
+  {
+    "id": 18696927,
+    "company_display": "NVIDIA",
+    "title": "Developer Relationship Management Intern, NVIDIA DRIVE Automotive \u2013 Summer 2027",
+    "location": "USA, CA, Santa Clara",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-01T06:04:42.290119+00:00",
+    "date_discovered": "2026-12-01T06:06:36.972824+00:00"
+  },
+  {
+    "id": 18696991,
+    "company_display": "Infineon",
+    "title": "Internship - Data and AI (Artificial Intelligence) Analyst",
+    "location": "Singapore",
+    "url": "https://jobs.infineon.com/careers/job/563808972243779",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:10:41.904298+00:00"
+  },
+  {
+    "id": 18696994,
+    "company_display": "Infineon",
+    "title": "Internship - AI (Artificial Intelligence) Engineering",
+    "location": "Singapore",
+    "url": "https://jobs.infineon.com/careers/job/563808972282224",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:10:42.011918+00:00"
+  },
+  {
+    "id": 18696998,
+    "company_display": "Infineon",
+    "title": "Internship \u2013 AI Engineering & Analytics",
+    "location": "Singapore",
+    "url": "https://jobs.infineon.com/careers/job/563808972254066",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:10:42.115905+00:00"
+  },
+  {
+    "id": 18697002,
+    "company_display": "Infineon",
+    "title": "Internship - Network Engineer",
+    "location": "Samut Prakan",
+    "url": "https://jobs.infineon.com/careers/job/563808972210776",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:10:42.254178+00:00"
+  },
+  {
+    "id": 18697004,
+    "company_display": "Infineon",
+    "title": "Internship - System Engineering",
+    "location": "Bangkok",
+    "url": "https://jobs.infineon.com/careers/job/563808972200784",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:10:42.321105+00:00"
+  },
+  {
+    "id": 18697092,
+    "company_display": "Ralliant",
+    "title": "Software Platform Engineering Intern (Summer 2027)",
+    "location": "Beaverton, OR, USA",
+    "url": "https://ralliant.eightfold.ai/careers/job/1133916926493",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:13:51.206490+00:00"
+  },
+  {
+    "id": 18697095,
+    "company_display": "Ralliant",
+    "title": "AI Application Development Intern",
+    "location": "Shanghai, China",
+    "url": "https://ralliant.eightfold.ai/careers/job/1133916720139",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:13:51.260070+00:00"
+  },
+  {
+    "id": 18697102,
+    "company_display": "Ralliant",
+    "title": "Software Design Engineer Intern (Summer 2027)",
+    "location": "Beaverton, OR, USA",
+    "url": "https://ralliant.eightfold.ai/careers/job/1133916629667",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:13:51.326715+00:00"
+  },
+  {
+    "id": 18697105,
+    "company_display": "Ralliant",
+    "title": "Software Engineering Intern (Summer 2027)",
+    "location": "Beaverton, OR, USA",
+    "url": "https://ralliant.eightfold.ai/careers/job/1133916629093",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:13:51.390902+00:00"
+  },
+  {
+    "id": 18697152,
+    "company_display": "Ericsson",
+    "title": "Cloud Infrastructure Engineer Intern",
+    "location": "Milan, Italy",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121776796797",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:14:49.389108+00:00"
+  },
+  {
+    "id": 18697153,
+    "company_display": "Ericsson",
+    "title": "Core Network Engineer Intern",
+    "location": "Rome, Italy",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121776796856",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:14:49.393674+00:00"
+  },
+  {
+    "id": 18697154,
+    "company_display": "Ericsson",
+    "title": "Junior IT Systems& Automation Intern MI",
+    "location": "Milan, Italy",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121777605247",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:14:49.397514+00:00"
+  },
+  {
+    "id": 18697155,
+    "company_display": "Ericsson",
+    "title": "AI Adoption Developer Internship",
+    "location": "Madrid, Comunidad de Madrid, Spain",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121777586863",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:14:49.401733+00:00"
+  },
+  {
+    "id": 18697156,
+    "company_display": "Ericsson",
+    "title": "New Grad-Radio Embedded SW Developer-BJ",
+    "location": "Beijing, China",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121777173372",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:14:49.405944+00:00"
+  },
+  {
+    "id": 18697158,
+    "company_display": "Ericsson",
+    "title": "New Grads - Packet Core Developer",
+    "location": "Seoul, Korea, Republic Of",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121777600978",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:14:49.416116+00:00"
+  },
+  {
+    "id": 18697159,
+    "company_display": "Ericsson",
+    "title": "New Grads 2028 Engineer in Sendai",
+    "location": "Sendai, Miyagi, Japan",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121777373217",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:14:49.419725+00:00"
+  },
+  {
+    "id": 18697160,
+    "company_display": "Ericsson",
+    "title": "Graduate Network Engineer",
+    "location": "Johannesburg, Gauteng, South Africa",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121777664681",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:14:49.424920+00:00"
+  },
+  {
+    "id": 18697163,
+    "company_display": "Ericsson",
+    "title": "New Grads 2028 Engineer in Yokohama",
+    "location": "SQ ShinYokohama, Kanagawa, Japan",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121777373117",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:14:49.435831+00:00"
+  },
+  {
+    "id": 18697166,
+    "company_display": "Ericsson",
+    "title": "Entry Level: Test & Systems Engineer - ISAC Over-the-Air Testing & Field Systems",
+    "location": "Lund, Sk\u00e5ne, Sweden",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121777619249",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:14:49.447844+00:00"
+  },
+  {
+    "id": 18697168,
+    "company_display": "Ericsson",
+    "title": "AI and Automation Engineer Intern",
+    "location": "Plano, Texas, USA",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121777071319",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:14:49.457072+00:00"
+  },
+  {
+    "id": 18697173,
+    "company_display": "Ericsson",
+    "title": "Junior IT Systems& Automation Intern RM",
+    "location": "Rome, Italy",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121777608640",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:14:49.481022+00:00"
+  },
+  {
+    "id": 18697178,
+    "company_display": "Ericsson",
+    "title": "Intern-Software Developer",
+    "location": "Beijing, China",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121777643035",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:14:49.498380+00:00"
+  },
+  {
+    "id": 18697179,
+    "company_display": "Ericsson",
+    "title": "Intern-Embedded Software Developer",
+    "location": "Beijing, China",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121777685726",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:14:49.502024+00:00"
+  },
+  {
+    "id": 18697180,
+    "company_display": "Ericsson",
+    "title": "New Grads 2028 - R&D Radio SW Development Engineer",
+    "location": "SQ ShinYokohama, Kanagawa, Japan",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121777201153",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:14:49.506716+00:00"
+  },
+  {
+    "id": 18697185,
+    "company_display": "Ericsson",
+    "title": "Entry Level: Erlang Software Developer",
+    "location": "G\u00f6teborg, V\u00e4stra G\u00f6taland, Sweden",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121776836269",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:14:49.528179+00:00"
+  },
+  {
+    "id": 18697192,
+    "company_display": "Micron",
+    "title": "Intern - HIG-HBM Product System Engineering",
+    "location": "Fab 10A, Singapore",
+    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product-System-Engineering_JR114602",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T07:02:12.090590+00:00",
+    "date_discovered": "2026-12-01T07:05:49.000787+00:00"
+  },
+  {
+    "id": 18697292,
+    "company_display": "Autonation",
+    "title": "Intern - Security Architecture, Engineering and Operations",
+    "location": "Fort Lauderdale, Florida, USA",
+    "url": "https://autonation.wd5.myworkdayjobs.com/Careers/job/AutoNation-Headquarters/Intern---Security-Architecture--Engineering-and-Operations_JR2026153034/apply",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T00:00:00+00:00",
+    "date_discovered": "2026-12-01T07:11:52.674772+00:00"
+  },
+  {
+    "id": 18697357,
+    "company_display": "Plexus",
+    "title": "Intern - Software Engineer (Summer 2027)",
+    "location": "Neenah, WI",
+    "url": "https://jobs.plexus.com/careers/job/1099551218197",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T07:13:39.895599+00:00"
+  },
+  {
+    "id": 18697373,
+    "company_display": "Honeywell",
+    "title": "Intern Bachelors Software Eng",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163224",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T00:00:00+00:00",
+    "date_discovered": "2026-12-01T08:05:27.336421+00:00"
+  },
+  {
+    "id": 18697445,
+    "company_display": "PwC",
+    "title": "Global Technology Solutions - Business Solutions (ServiceNow) Off-Cycle Internship (Jul - Dec 27)",
+    "location": "Singapore",
+    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Global-Technology-Solutions---Business-Solutions--ServiceNow--Off-Cycle-Internship--Jul---Dec-27-_777383WD",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T08:01:23.973554+00:00",
+    "date_discovered": "2026-12-01T08:08:26.720565+00:00"
+  },
+  {
+    "id": 18697446,
+    "company_display": "PwC",
+    "title": "Global Technology Solutions - Service Delivery Off-Cycle Internship (Jul - Dec 27)",
+    "location": "Singapore",
+    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Global-Technology-Solutions---Service-Delivery-Off-Cycle-Internship--Jul---Dec-27-_777382WD",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T08:01:24.000881+00:00",
+    "date_discovered": "2026-12-01T08:08:26.740982+00:00"
+  },
+  {
+    "id": 18697492,
+    "company_display": "Eli Lilly",
+    "title": "Intern - External Manufacturing Technology",
+    "location": "IN: Lilly Bengaluru",
+    "url": "https://lilly.wd115.myworkdayjobs.com/en-US/CMP/job/IN-Lilly-Bengaluru/Intern---External-Manufacturing-Technology_R-114679-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T08:10:06.087851+00:00",
+    "date_discovered": "2026-12-01T08:10:22.226820+00:00"
+  },
+  {
+    "id": 18697589,
+    "company_display": "Robinhood",
+    "title": "Corporate Systems Intern (Summer 2027)",
+    "location": "Menlo Park, CA",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-01T08:00:34+00:00",
+    "date_discovered": "2026-12-01T09:00:20.542484+00:00"
+  },
+  {
+    "id": 18697593,
+    "company_display": "Robinhood",
+    "title": "Enterprise Security Intern (Summer 2027)",
+    "location": "Menlo Park, CA",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-01T08:00:35+00:00",
+    "date_discovered": "2026-12-01T09:00:20.572730+00:00"
+  },
+  {
+    "id": 18697598,
+    "company_display": "Robinhood",
+    "title": "Software Engineering Intern, iOS (Summer 2027)",
+    "location": "Menlo Park, CA",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-01T08:00:34+00:00",
+    "date_discovered": "2026-12-01T09:00:20.667289+00:00"
+  },
+  {
+    "id": 18697659,
+    "company_display": "Johnson Controls",
+    "title": "IT Intern",
+    "location": "Pune-Maharashtra-India",
+    "url": "https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286530",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T09:02:30.545073+00:00",
+    "date_discovered": "2026-12-01T09:06:54.581474+00:00"
+  },
+  {
+    "id": 18697696,
+    "company_display": "Intel",
+    "title": "Compiler Engineer Graduate Intern",
+    "location": "USA, California, Folsom",
+    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Folsom/Compiler-Engineer-Graduate-Intern_JR0287520",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-01T09:09:15.676768+00:00",
+    "date_discovered": "2026-12-01T09:09:16.853710+00:00"
+  },
+  {
+    "id": 18697726,
+    "company_display": "Microsoft",
+    "title": "UX Engineer: Intern Opportunities for University Students",
+    "location": "USA, Washington, Redmond",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T09:11:56.567251+00:00"
+  },
+  {
+    "id": 18697815,
+    "company_display": "ByteDance",
+    "title": "Software Engineer - Graduate (CIS) - 2027 Start",
+    "location": "San Jose, California",
+    "url": "https://joinbytedance.com/search/7714218114375764277",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T10:08:21.786529+00:00"
   }
 ]
